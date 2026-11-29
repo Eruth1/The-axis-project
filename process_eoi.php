@@ -5,14 +5,12 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST" || !isset($_POST["jobref"])) {
     exit();
 }
 
-
 function sanitise_input($data) {
     $data = trim($data);
     $data = stripslashes($data);
     $data = htmlspecialchars($data);
     return $data;
 }
-
 
 function get_field($name) {
     return isset($_POST[$name]) ? sanitise_input($_POST[$name]) : "";
@@ -31,14 +29,12 @@ $email       = get_field("email");
 $phone       = get_field("phone");
 $otherskills = get_field("otherskills");
 
-
 $skills = [];
 if (isset($_POST["skills"]) && is_array($_POST["skills"])) {
     foreach ($_POST["skills"] as $skill) {
         $skills[] = sanitise_input($skill);
     }
 }
-
 
 $errors = [];
 
@@ -59,7 +55,6 @@ if ($lastname === "") {
 } elseif (!preg_match("/^[A-Za-z]{1,20}$/", $lastname)) {
     $errors[] = "Last name must be letters only, maximum 20 characters.";
 }
-
 
 $dob_for_db = "";
 if ($dob === "") {
@@ -136,7 +131,6 @@ $skill_css  = in_array("CSS", $skills, true) ? 1 : 0;
 $skill_js   = in_array("JavaScript", $skills, true) ? 1 : 0;
 $skill_sql  = in_array("SQL", $skills, true) ? 1 : 0;
 
-
 $eoi_number = null;
 $db_error   = false;
 
@@ -146,7 +140,6 @@ if (count($errors) === 0) {
     try {
         $conn = mysqli_connect($host, $user, $pwd, $sql_db);
 
-    
         $create_table = "CREATE TABLE IF NOT EXISTS eoi (
             EOInumber    INT AUTO_INCREMENT PRIMARY KEY,
             job_ref      CHAR(5)      NOT NULL,
@@ -169,7 +162,6 @@ if (count($errors) === 0) {
         )";
         mysqli_query($conn, $create_table);
 
-        
         $insert = "INSERT INTO eoi (job_ref, first_name, last_name, dob, gender,
                        street, suburb, state, postcode, email, phone,
                        skill_html, skill_css, skill_js, skill_sql, other_skills)
@@ -181,7 +173,6 @@ if (count($errors) === 0) {
             $skill_html, $skill_css, $skill_js, $skill_sql, $otherskills);
         mysqli_stmt_execute($stmt);
 
-       
         $eoi_number = mysqli_insert_id($conn);
 
         mysqli_stmt_close($stmt);

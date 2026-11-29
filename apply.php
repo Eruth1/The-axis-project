@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apply | Reel House</title>
 <link rel="stylesheet" href="styles.css">
-<!-- Embedded CSS: rules used only on the application form -->
 <style>
   legend small{font-weight:400;color:var(--muted)}
 </style>

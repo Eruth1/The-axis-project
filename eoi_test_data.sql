@@ -1,8 +1,3 @@
--- Test EOI records for manage.php
--- Import AFTER axis_project.sql (which creates the eoi table).
--- Covers: both job references, shared first/last names, all three statuses,
--- different skill combinations, states and an empty other_skills value.
-
 USE `axis_project`;
 
 INSERT INTO `eoi`
