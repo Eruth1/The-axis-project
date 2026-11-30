@@ -1,5 +1,5 @@
 <nav>
-  <a class="logo" href="index.php"><img src="asdlogo.svg" alt="" width="32" height="32">Reel House</a>
+  <a class="logo" href="index.php"><img src="logo.svg" alt="" width="32" height="32">Reel House</a>
   <ul>
     <li><a href="index.php"<?= $cur("index.php") ?>>Home</a></li>
     <li><a href="index.php#work">Work</a></li>
