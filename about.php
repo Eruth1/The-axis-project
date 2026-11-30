@@ -90,7 +90,7 @@ include "header.inc";
         </ul>
       </div>
       <figure class="group-photo">
-        <img src="images/group-photo.jpg" alt="Photo of The Axis group members" width="480" height="263">
+        <img src="group-photo.jpg" alt="Photo of The Axis group members" width="480" height="263">
         <figcaption>The Axis team, 2026</figcaption>
       </figure>
     </div>
