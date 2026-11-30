@@ -19,7 +19,7 @@ include "header.inc";
           <a class="btn" href="apply.php">Start a project</a>
           <a class="text" href="#work">See our work</a>
         </div>
-        <img class="hero-img" src="images/hero-reel.svg" alt="Illustration of a film reel and a clapperboard" width="320" height="180">
+        <img class="hero-img" src="hero-reel.svg" alt="Illustration of a film reel and a clapperboard" width="320" height="180">
       </div>
       <div class="phone" aria-label="Example campaign result">
         <div class="bars"><i></i><i></i><i></i></div>
