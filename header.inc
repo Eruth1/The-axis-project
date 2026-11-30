@@ -1,5 +1,9 @@
 <?php
 $page_title = $page_title ?? "Reel House";
+$current_page = basename($_SERVER["PHP_SELF"]);
+$cur = function ($page) use ($current_page) {
+    return $page === $current_page ? ' aria-current="page"' : '';
+};
 ?>
 <!DOCTYPE html>
 <html lang="en">
