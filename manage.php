@@ -160,7 +160,7 @@ $page_css   = <<<'CSS'
   .filter-form{display:flex;flex-wrap:wrap;gap:1em;align-items:flex-end;margin:1em 0}
   .filter-form p{margin:0}
   .filter-form label{display:block;font-weight:600;margin-bottom:.25em}
-  .status-form{display:flex;gap:.4em;align-items:center}
+  .status-form{display:flex;gap:.4em;align-items:center;background:none;border:0;border-radius:0;box-shadow:none;padding:0}
   .status-form .btn{padding:.3em .8em;font-size:.85rem}
   .who-bar{display:flex;flex-wrap:wrap;gap:1em;align-items:center;justify-content:space-between}
   .danger{margin-top:1em;padding:1em;border:2px solid #c0392b;border-radius:8px}
