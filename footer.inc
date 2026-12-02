@@ -8,6 +8,7 @@
     <p><a href="mailto:thanhntfsc0262@fpt.edu.vn">thanhntfsc0262@fpt.edu.vn</a></p>
     <p class="acknowledgement">We acknowledge the Traditional Custodians of the lands on which Swinburne University of Technology operates, the Wurundjeri Woi-wurrung people of the Kulin Nation, and pay our respects to Elders past and present. <a href="jobs.php#inclusion">Read our commitment to Aboriginal and Torres Strait Islander peoples</a>.</p>
     <p lang="en">GenAI acknowledgement: Quang Hung Phat Tran used Claude to check the code for errors. Fixing mistakes in about.php file</p>
+    <p lang="vi">Ghi nhận sử dụng GenAI: Nguyen The Son Pham đã dùng Claude (Anthropic) để hỗ trợ viết và kiểm tra bảng eoi, apply.php và process_eoi.php check error code, kiểm tra validate phía server và tạo dữ liệu test.</p>
   </div>
 </footer>
 
