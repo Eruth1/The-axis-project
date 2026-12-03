@@ -5,6 +5,7 @@
   --bg:#f6f6fb; --fg:#14163a; --edge:#14163a; --muted:#4a4d78; --field:#fff; --panel:#14163a;
   --display:"Times New Roman",Times,"Liberation Serif",serif;
   --body:"Times New Roman",Times,"Liberation Serif",serif;
+  
 }
 /* ===== Base reset, page defaults and focus outline (accessibility) ===== */
 *{box-sizing:border-box;margin:0;padding:0}
@@ -347,3 +348,15 @@ footer .acknowledgement{flex-basis:100%;max-width:80ch;padding-top:14px;border-t
 /* ===== Tables: explicit hex colours and row hover ===== */
 .interests thead th{background:#ffd23f;color:#14163a}
 .interests tbody tr:hover th,.interests tbody tr:hover td:not([rowspan]){background:#ffe9a0;color:#14163a}
+.search-btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #2a3fe0;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #1a1a3a;
+  border-radius: 6px;
+}
+.search-btn:hover { background: #1a1a3a; }
+.search-btn:focus-visible { outline: 3px solid #2a3fe0; outline-offset: 2px; }

@@ -16,6 +16,13 @@ include "header.inc";
         <h1>Content people finish watching.</h1>
         <p>We plan, shoot, edit and promote short video and social campaigns for brands in Vietnam and across Southeast Asia.</p>
         <div class="hero-actions">
+          <a class="search-icon" href="search_eoi.php" aria-label="Search EOIs" title="Search EOIs">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+       stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="10.5" cy="10.5" r="6.5"></circle>
+    <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+  </svg>
+</a>
           <a class="btn" href="apply.php">Start a project</a>
           <a class="text" href="#work">See our work</a>
         </div>
