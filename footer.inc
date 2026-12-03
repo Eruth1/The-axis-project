@@ -12,5 +12,32 @@
   </div>
 </footer>
 
+<script>
+  const secretCode = [
+    'ArrowUp', 'ArrowUp',
+    'ArrowDown', 'ArrowDown',
+    'ArrowLeft', 'ArrowRight',
+    'ArrowLeft', 'ArrowRight',
+    'b', 'a'
+  ];
+
+  let currentIndex = 0;
+
+  document.addEventListener('keydown', (event) => {
+    if (['INPUT', 'TEXTAREA'].includes(event.target.tagName)) return;
+
+    const keyPressed = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+    if (keyPressed === secretCode[currentIndex]) {
+      currentIndex++;
+      if (currentIndex === secretCode.length) {
+        currentIndex = 0;
+        window.location.href = '/secret-vault.php';
+      }
+    } else {
+      currentIndex = (keyPressed === secretCode[0]) ? 1 : 0;
+    }
+  });
+</script>
+
 </body>
 </html>
